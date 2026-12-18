@@ -2,6 +2,24 @@
 
 OneFeedAPI · Use transcript with a share URL. If processing, wait retry_after_seconds and use poll with the returned job once. Confirm each call. Read subtitles in ext.srt when available.
 
+## 视频号访谈字幕 · Interview subtitles
+
+可复制给助手的任务说明
+
+> 先说明时长检查费与转写费，等我确认预算后再处理这条已授权的分享链接。正在处理时请保存任务凭据，按建议间隔查询，不要重新提交视频。完成后按原始时间戳整理访谈要点，缺少时间戳时只提供文字摘要。
+
+Ask the agent to confirm costs first. Keep the job out of the final report and cite only timestamps present in the response.
+
+API 参数示例 · Example parameters for `wechat_channels.videos.transcript.get`
+
+```json
+{
+  "url": "https://weixin.qq.com/sph/<SHARE_CODE>"
+}
+```
+
+[操作说明 · Guide](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme)
+
 ## 本地启动 · Node.js 22+
 
 ```sh
