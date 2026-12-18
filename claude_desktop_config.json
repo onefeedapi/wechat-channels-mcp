@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wechat-channels-mcp": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/wechat-channels-mcp/server.mjs"
+      ]
+    }
+  }
+}
