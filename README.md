@@ -46,3 +46,9 @@ Only inspect is free. For live calls set ONEFEED_API_KEY through the client secr
 Cursor is optional. For inspect pass only operation, e.g. search.
 
 [Setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp)
+
+**[视频号访谈的时间引用](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=field_note)**
+
+要求助手在每个结论旁列出原话与时间段。任务仍在处理时沿用任务凭据，避免重复提交分享链接。
+
+Request a quote and timestamp for each claim, then verify it against the audio.
