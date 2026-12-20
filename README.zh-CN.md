@@ -1,0 +1,47 @@
+# 微信视频号搜索与转文字 MCP
+
+[English](README.en.md) · [OneFeedAPI](README.md)
+
+查找访谈用 search，已获授权的分享链接可直接交给 transcript。等待时只把任务凭据交给 poll，别放进最终报告。完成后抽查一句话的时间范围和原始音频是否一致。
+
+## 示例与结果核对
+
+在仓库根目录运行。
+```sh
+node --test server.test.mjs
+```
+处理中保存 job，示例中的占位符不能用于查询。完成后从 ext.srt 读取字幕。
+```json
+{
+  "data": {
+    "item": {
+      "status": "processing",
+      "job": "<PRIVATE_JOB>",
+      "retry_after_seconds": 5
+    }
+  }
+}
+```
+
+```json
+{
+  "data": {
+    "item": {
+      "text": "先把咖啡豆磨成粗粉。",
+      "ext": {
+        "srt": "1\n00:00:00,000 --> 00:00:02,500\n先把咖啡豆磨成粗粉。"
+      }
+    }
+  }
+}
+```
+把 [客户端配置](claude_desktop_config.json) 中的脚本路径改为本地绝对路径。重启客户端，先执行 inspect，operation 选 transcript。
+
+## 相关接口与参数
+
+- [微信搜一搜视频号视频搜索](https://onefeedapi.com/zh/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_zh)
+- [视频号视频转文字（逐字稿）](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_zh)
+
+仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=guide_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=guide_zh)

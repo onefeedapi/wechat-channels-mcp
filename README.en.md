@@ -1,0 +1,47 @@
+# Search and transcribe WeChat Channels videos with MCP
+
+[简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
+
+Use search to discover interviews or transcript for an authorized share link. Give poll the private job reference and omit it from the final report. Check a quoted interval against the recording before publishing it.
+
+## Try the example and check the result
+
+Run from the repository root.
+```sh
+node --test server.test.mjs
+```
+Keep the job private while processing. The placeholder below cannot retrieve a task. Read subtitles from ext.srt when available.
+```json
+{
+  "data": {
+    "item": {
+      "status": "processing",
+      "job": "<PRIVATE_JOB>",
+      "retry_after_seconds": 5
+    }
+  }
+}
+```
+
+```json
+{
+  "data": {
+    "item": {
+      "text": "先把咖啡豆磨成粗粉。",
+      "ext": {
+        "srt": "1\n00:00:00,000 --> 00:00:02,500\n先把咖啡豆磨成粗粉。"
+      }
+    }
+  }
+}
+```
+Edit the script path in the [client configuration](claude_desktop_config.json) to an absolute path. Restart the client and inspect the transcript operation first.
+
+## Endpoint reference
+
+- [WeChat Channels video search](https://onefeedapi.com/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_en)
+- [WeChat Channels video transcript](https://onefeedapi.com/apis/wechat_channels/videos/transcript/get/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_en)
+
+Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page.
+
+[Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=guide_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=guide_en)

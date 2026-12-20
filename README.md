@@ -1,4 +1,17 @@
-# 微信视频号搜索与转文字 · WeChat Channels MCP
+# 微信视频号搜索与转文字 MCP · Search and transcribe WeChat Channels videos with MCP
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en)
+
+查找访谈用 search，已获授权的分享链接可直接交给 transcript。等待时只把任务凭据交给 poll，别放进最终报告。完成后抽查一句话的时间范围和原始音频是否一致。
+
+Use search to discover interviews or transcript for an authorized share link. Give poll the private job reference and omit it from the final report. Check a quoted interval against the recording before publishing it.
+
+| 中文接口文档 | API reference |
+|---|---|
+| [微信搜一搜视频号视频搜索](https://onefeedapi.com/zh/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_zh) | [WeChat Channels video search](https://onefeedapi.com/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_en) |
+| [视频号视频转文字（逐字稿）](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_zh) | [WeChat Channels video transcript](https://onefeedapi.com/apis/wechat_channels/videos/transcript/get/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=reference_en) |
 
 OneFeedAPI · Use transcript with a share URL. If processing, wait retry_after_seconds and use poll with the returned job once. Confirm each call. Read subtitles in ext.srt when available.
 
