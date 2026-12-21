@@ -1,6 +1,14 @@
-# Search and transcribe WeChat Channels videos with MCP
+# WeChat Channels MCP and batch subtitle export
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
+
+## [Batch Channels interviews to text and SRT](examples/workflow/README.md)
+
+Put authorized public share links in editing order in `urls`. Exact duplicates run once. This Python companion runs independently of an MCP client.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 Use search to discover interviews or transcript for an authorized share link. Give poll the private job reference and omit it from the final report. Check a quoted interval against the recording before publishing it.
 

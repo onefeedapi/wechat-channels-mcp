@@ -1,6 +1,14 @@
-# 微信视频号搜索与转文字 MCP
+# 视频号搜索与转文字 MCP、批量字幕导出
 
 [English](README.en.md) · [OneFeedAPI](README.md)
+
+## [批量转写视频号访谈，导出文字和 SRT 字幕](examples/workflow/README.zh-CN.md)
+
+剪两段访谈时，最怕把等待中的任务当成失败，再交一次链接。这个 Python 工具可以单独运行，无需安装 MCP 客户端。把有权处理的公开分享短链按剪辑顺序放入 `urls`，完全相同的链接只处理一次。
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 查找访谈用 search，已获授权的分享链接可直接交给 transcript。等待时只把任务凭据交给 poll，别放进最终报告。完成后抽查一句话的时间范围和原始音频是否一致。
 

@@ -1,8 +1,18 @@
-# 微信视频号搜索与转文字 MCP · Search and transcribe WeChat Channels videos with MCP
+# 视频号搜索与转文字 MCP、批量字幕导出 · WeChat Channels MCP and batch subtitle export
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en)
+
+## [批量转写视频号访谈，导出文字和 SRT 字幕](examples/workflow/README.zh-CN.md)
+
+[Batch Channels interviews to text and SRT](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
+
+离线示例，无需密钥。Run offline with Python 3.9+.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 查找访谈用 search，已获授权的分享链接可直接交给 transcript。等待时只把任务凭据交给 poll，别放进最终报告。完成后抽查一句话的时间范围和原始音频是否一致。
 

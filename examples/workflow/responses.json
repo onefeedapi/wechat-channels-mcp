@@ -1,0 +1,52 @@
+[
+  {
+    "data": {
+      "item": {
+        "status": "processing",
+        "job": "offline-reference",
+        "retry_after_seconds": 3
+      }
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:00:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.02"
+      }
+    }
+  },
+  {
+    "data": {
+      "item": {
+        "text": "先检查设备。",
+        "ext": {
+          "srt": "1\n00:00:00,000 --> 00:00:02,300\n先检查设备。\n"
+        }
+      }
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:01:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.028571"
+      }
+    }
+  },
+  {
+    "data": {
+      "item": {
+        "text": "第二段没有时间码。"
+      }
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:02:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.048571"
+      }
+    }
+  }
+]
