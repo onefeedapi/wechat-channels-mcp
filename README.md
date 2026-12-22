@@ -2,6 +2,14 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
+### [为什么两条视频只导出一个字幕文件？](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-mcp)
+
+清单第 1 行包含 video-001.srt，第 2 行只有 video-002.txt。第二条没有分段时间戳。先保留文字，别虚构字幕时间，也别重复提交原链接。
+
+### [Why did two videos produce just one subtitle file?](https://onefeedapi.com/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-mcp)
+
+Row 1 includes video-001.srt. Row 2 has only video-002.txt because the response lacks timed segments. Keep the transcript and leave the subtitle column blank. Resubmitting the original link can start another paid job.
+
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en)
 
 ## [批量转写视频号访谈，导出文字和 SRT 字幕](examples/workflow/README.zh-CN.md)

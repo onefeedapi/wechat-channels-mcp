@@ -2,6 +2,10 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+### [为什么两条视频只导出一个字幕文件？](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-mcp)
+
+清单第 1 行包含 video-001.srt，第 2 行只有 video-002.txt。第二条没有分段时间戳。先保留文字，别虚构字幕时间，也别重复提交原链接。
+
 ## [批量转写视频号访谈，导出文字和 SRT 字幕](examples/workflow/README.zh-CN.md)
 
 剪两段访谈时，最怕把等待中的任务当成失败，再交一次链接。这个 Python 工具可以单独运行，无需安装 MCP 客户端。把有权处理的公开分享短链按剪辑顺序放入 `urls`，完全相同的链接只处理一次。

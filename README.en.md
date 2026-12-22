@@ -2,6 +2,10 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+### [Why did two videos produce just one subtitle file?](https://onefeedapi.com/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-mcp)
+
+Row 1 includes video-001.srt. Row 2 has only video-002.txt because the response lacks timed segments. Keep the transcript and leave the subtitle column blank. Resubmitting the original link can start another paid job.
+
 ## [Batch Channels interviews to text and SRT](examples/workflow/README.md)
 
 Put authorized public share links in editing order in `urls`. Exact duplicates run once. This Python companion runs independently of an MCP client.
