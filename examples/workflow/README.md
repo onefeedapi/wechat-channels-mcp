@@ -31,4 +31,4 @@ Copy [input.json](input.json) to `my-input.json` in your home folder. Replace th
 python3 runner.py --live --input "$HOME/my-input.json" --budget 0.40 --run review01
 ```
 
-The budget is a cumulative USD ceiling for this run, not the invoice. Empty pages and some errors can cost money. Increase the total with the same run name, input and key to continue. Replace demo in the output path with your run name. Keep state.json private. Resume after interruption with the identical command. Unconfirmed requests reuse the same idempotency key for up to 23 hours. Reconcile older requests before proceeding.
+The budget is a cumulative USD ceiling for this run, not the invoice. Successful empty pages may use credits. Failed requests are free. Increase the total with the same run name, input and key to continue. Replace demo in the output path with your run name. Keep state.json private. Resume after interruption with the identical command. Unconfirmed requests reuse the same idempotency key for up to 23 hours. Reconcile older requests before proceeding.
