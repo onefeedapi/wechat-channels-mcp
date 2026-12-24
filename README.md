@@ -10,7 +10,7 @@
 
 Row 1 includes video-001.srt. Row 2 has only video-002.txt because the response lacks timed segments. Keep the transcript and leave the subtitle column blank. Resubmitting the original link can start another paid job.
 
-[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en)
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh&capability=wechat_channels.videos.transcript.get) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en&capability=wechat_channels.videos.transcript.get) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en)
 
 ## [批量转写视频号访谈，导出文字和 SRT 字幕](examples/workflow/README.zh-CN.md)
 
@@ -76,7 +76,7 @@ Only inspect is free. For live calls set ONEFEED_API_KEY through the client secr
 
 Cursor is optional. For inspect pass only operation, e.g. search.
 
-[Setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp)
+[Setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&capability=wechat_channels.videos.transcript.get)
 
 **[视频号访谈的时间引用](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=field_note)**
 
