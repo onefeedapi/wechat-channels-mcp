@@ -6,6 +6,41 @@
 
 Row 1 includes video-001.srt. Row 2 has only video-002.txt because the response lacks timed segments. Keep the transcript and leave the subtitle column blank. Resubmitting the original link can start another paid job.
 
+<!-- task-install -->
+
+## Cut a transcript without paying for a second transcription
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet)
+
+```sh
+npx skills add onefeedapi/skills --skill channels-cut-sheet
+```
+
+Use the cut sheet for an existing transcript. For A at 1–4 s and B at 3.5–6.2 s, the merged clip lasts 5.2 s. Keep both segment IDs. Use the transcript skill only when you need text or an existing job result.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[wechat-channels-transcript](https://github.com/onefeedapi/skills/tree/main/wechat-channels-transcript)
+
+`npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+
+[caption-review](https://github.com/onefeedapi/creator-desk/tree/main/caption-review)
+
+`npx skills add onefeedapi/creator-desk --skill caption-review`
+
+[wechat-series-index](https://github.com/onefeedapi/skills/tree/main/wechat-series-index)
+
+`npx skills add onefeedapi/skills --skill wechat-series-index`
+
+[wechat-replay-schedule](https://github.com/onefeedapi/skills/tree/main/wechat-replay-schedule)
+
+`npx skills add onefeedapi/skills --skill wechat-replay-schedule`
+
+</details>
+
+<!-- /task-install -->
+
 ## [Batch Channels interviews to text and SRT](examples/workflow/README.md)
 
 Put authorized public share links in editing order in `urls`. Exact duplicates run once. This Python companion runs independently of an MCP client.

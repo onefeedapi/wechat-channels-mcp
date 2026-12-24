@@ -12,6 +12,43 @@ Row 1 includes video-001.srt. Row 2 has only video-002.txt because the response 
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh&capability=wechat_channels.videos.transcript.get) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en&capability=wechat_channels.videos.transcript.get) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp&utm_content=readme_en)
 
+<!-- task-install -->
+
+## 从逐字稿到剪辑点 · Cut a transcript without paying for a second transcription
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet)
+
+```sh
+npx skills add onefeedapi/skills --skill channels-cut-sheet
+```
+
+已有逐字稿时直接选剪辑单。仅用样本，A 为 1–4 秒，B 为 3.5–6.2 秒。合并重叠区间后算总时长，保留原片段编号。
+
+Use the cut sheet for an existing transcript. For A at 1–4 s and B at 3.5–6.2 s, the merged clip lasts 5.2 s. Keep both segment IDs. Use the transcript skill only when you need text or an existing job result.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[视频号转文字与时间戳 · wechat-channels-transcript](https://github.com/onefeedapi/skills/tree/main/wechat-channels-transcript)
+
+`npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+
+[视频号字幕时间轴验收 · caption-review](https://github.com/onefeedapi/creator-desk/tree/main/caption-review)
+
+`npx skills add onefeedapi/creator-desk --skill caption-review`
+
+[视频号合集课程目录 · wechat-series-index](https://github.com/onefeedapi/skills/tree/main/wechat-series-index)
+
+`npx skills add onefeedapi/skills --skill wechat-series-index`
+
+[视频号直播回放排期复盘 · wechat-replay-schedule](https://github.com/onefeedapi/skills/tree/main/wechat-replay-schedule)
+
+`npx skills add onefeedapi/skills --skill wechat-replay-schedule`
+
+</details>
+
+<!-- /task-install -->
+
 ## [批量转写视频号访谈，导出文字和 SRT 字幕](examples/workflow/README.zh-CN.md)
 
 [Batch Channels interviews to text and SRT](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
